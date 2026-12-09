@@ -13,7 +13,7 @@ src/MealPlanner.Core/           the library (reused later by the Blazor app and 
   IngredientCatalog.cs          canonical names + aliases ("scallion" = "green onion")
   Planner.cs                    scoring, reservations, grocery list
 tests/MealPlanner.Core.Tests/   xUnit tests for the rules in the spec
-samples/PlannerConsole/         prints a sample week from FamilyRecipes.cs
+samples/PlannerConsole/         prints a sample week from StarterData.cs
 ```
 
 ## Build and run
@@ -25,7 +25,7 @@ dotnet test tests/MealPlanner.Core.Tests
 dotnet run --project samples/PlannerConsole
 ```
 
-Status: written without a compiler available, so the first build may surface small fixes.
+CI builds the app, runs the tests and prints the sample week on every push and pull request.
 
 ## How a plan is chosen
 
